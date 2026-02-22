@@ -107,3 +107,11 @@ def github_get(path: str, **params) -> requests.Response:
     resp = requests.get(url, headers=get_headers(), params=params)
     resp.encoding = "utf-8"
     return resp
+
+
+def github_post(path: str, json_body: dict) -> requests.Response:
+    """POST request to the GitHub API. `path` is appended to the repo URL."""
+    url = f"https://api.github.com/repos/{REPO}/{path}"
+    resp = requests.post(url, headers=get_headers(), json=json_body)
+    resp.encoding = "utf-8"
+    return resp
