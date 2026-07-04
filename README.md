@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/iskanderal-auto-review-claudemcp-badge.png)](https://mseep.ai/app/iskanderal-auto-review-claudemcp)
+
 # PR Review MCP Server
 
 > **AI-assisted code review tool for developers/AQA engineers**
